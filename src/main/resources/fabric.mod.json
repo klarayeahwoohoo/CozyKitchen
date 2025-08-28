@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "cozykitchen",
+  "version": "${version}",
+  "name": "CozyKitchen",
+  "description": "",
+  "authors": [],
+  "contact": {
+    "contact":"send pigeon"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/cozykitchen/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "cat.klara.cozykitchen.client.CozykitchenDataGenerator"
+    ],
+    "client": [
+      "cat.klara.cozykitchen.client.CozykitchenClient"
+    ],
+    "main": [
+      "cat.klara.cozykitchen.Cozykitchen"
+    ]
+  },
+  "mixins": [
+    "cozykitchen.mixins.json",
+    {
+      "config": "cozykitchen.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
